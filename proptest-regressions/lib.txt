@@ -1,0 +1,12 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc d8410ed29f935609214ea7574215ba2fb08aee88badb995cb74c7d93bcea4e1b # shrinks to jsons = ["\"\"\"\""]
+cc a2fdc1360fb9c0508bc4771c8f76469372f0cd4d817fdd541c3207e9b7ac8500 # shrinks to json = "\"\"\"\""
+cc 0575acabf56c54fca35763c0491597380dee2f0945565f1e8152c01836d5257b # shrinks to json = "{\"a\":\"\"g\"\",\"a\":\"\"\"\"}", trim_end = 1
+cc 88f5869c3cbf63ade685fba5d3cc50001f8306feb3037a1693afdb7669134fe6 # shrinks to json = "\"a\""
+cc 7cc2c2eda75fdbf18d45871d3b2183f34872943236879bc90f352294757d6987 # shrinks to json = "{\"a\":\"aa\",\"aaaaa\":\"aaaaaaaaaa\",\"aa\":\"aaaaaaaaaa\",\"aaaa\":\"aaaaa\"}"
+cc c5f1b84980e8070af1125787aa39c0ece168d2be69767b8a917720c292af94a7 # shrinks to jsons = ["{\"a\":[]}"]

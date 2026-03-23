@@ -1,0 +1,12 @@
+/target
+
+# Profiling artifacts
+flamegraph*.svg
+perf.data*
+
+# Project-internal docs (not part of the crate)
+spec.md
+performance.md
+
+# Local build config
+.cargo/
